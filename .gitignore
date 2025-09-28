@@ -1,0 +1,62 @@
+# 编译输出目录
+bin/
+obj/
+
+# 用户特定的文件
+*.suo
+*.ntvs*
+*.njsproj
+*.sln*
+*.sw?
+
+# 配置文件
+*.user
+*.userosscache
+*.sln.docstates
+
+# 构建输出
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+
+# 测试结果
+[Oo]ut/
+
+# 日志文件
+*.log
+
+# 包目录
+.packages/
+
+# .NET Core 项目文件
+*.runtimeconfig.json
+
+# IDE 配置
+.vscode/launch.json
+.vscode/tasks.json
+.idea/
+*.csproj.user
+
+# 操作系统文件
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# 数据库文件
+app.db
+*.sqlite
+*.sqlite3
+
+# 临时文件
+*.tmp
+*.temp
+*.bak
+*.old
