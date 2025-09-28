@@ -13,6 +13,7 @@ obj/
 *.user
 *.userosscache
 *.sln.docstates
+appsettings.json
 
 # 构建输出
 [Dd]ebug/
