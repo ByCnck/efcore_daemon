@@ -12,3 +12,15 @@ public class User
     public required string Email { get; set; }
     public DateTime CreatedAt { get; set; }
 }
+
+/*
+[Table("users")]
+public class User
+{
+    [Column("id")]
+    public int Id { get; set; }
+    
+    [Column("name")]
+    public string Name { get; set; }
+}
+*/
