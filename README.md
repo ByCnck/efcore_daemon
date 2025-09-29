@@ -126,7 +126,21 @@ EFCoreSample/
    }
    ```
 
-3. 构建并运行项目：
+3. 还原项目依赖：
+   ```bash
+   dotnet restore
+   ```
+   
+   或者手动安装依赖包：
+   ```bash
+   dotnet add package Microsoft.EntityFrameworkCore --version 9.0.9
+   dotnet add package Microsoft.EntityFrameworkCore.Design --version 9.0.9
+   dotnet add package Npgsql.EntityFrameworkCore.PostgreSQL --version 9.0.2
+   dotnet add package Microsoft.Extensions.Configuration --version 8.0.0
+   dotnet add package Microsoft.Extensions.Configuration.Json --version 8.0.0
+   ```
+
+4. 构建并运行项目：
    ```bash
    dotnet run
    ```
@@ -245,6 +259,18 @@ private void ConfigureEntities(ModelBuilder modelBuilder)
 2. **NuGet 包还原失败**
    - 确认互联网连接正常
    - 尝试使用 `dotnet restore` 命令手动还原包
+
+3. **项目依赖包缺失**
+   - 运行 `dotnet restore` 命令还原项目所需的 NuGet 包
+   - 或者手动安装依赖包：
+     ```bash
+     dotnet add package Microsoft.EntityFrameworkCore --version 9.0.9
+     dotnet add package Microsoft.EntityFrameworkCore.Design --version 9.0.9
+     dotnet add package Npgsql.EntityFrameworkCore.PostgreSQL --version 9.0.2
+     dotnet add package Microsoft.Extensions.Configuration --version 8.0.0
+     dotnet add package Microsoft.Extensions.Configuration.Json --version 8.0.0
+     ```
+   - 确保能够访问 NuGet 包源
 
 3. **数据库连接错误**
    - 检查 PostgreSQL 服务是否正在运行：`sudo systemctl status postgresql.service`
